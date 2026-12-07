@@ -1,6 +1,6 @@
-﻿import React, { useState } from "react";
+import React, { useState } from "react";
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = import.meta.env.VITE_API_URL || `${API_BASE}";
 
 const SAMPLE_REPOS = [
   "https://github.com/tiangolo/fastapi",
@@ -249,3 +249,4 @@ export default function App() {
     </div>
   );
 }
+
